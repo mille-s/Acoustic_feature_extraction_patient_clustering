@@ -3,7 +3,7 @@
 Files corresponding with the 5 levels of granularity of the features... 
 
 ## 200_allFeats_UD.csv
-Contains all features provided by the Profiling-UD demo.
+Contains all features provided by the Profiling-UD.
 
 https://www.lrec-conf.org/proceedings/lrec2020/pdf/2020.lrec-1.883.pdf.
 
